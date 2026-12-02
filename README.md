@@ -1,5 +1,13 @@
-## Hi there 👋
+# Hi, I'm Amanveer Singh 👋
 
+Software Engineer with 4+ years of experience in software development.
+
+- 💻 Interested in Backend Development, System Design, and AI/ML.
+- 🛠️ Working with C#, .NET, React, Python, and SQL.
+- 🌱 Currently learning Machine Learning, Deep Learning, and Distributed Systems.
+- 🚀 Always learning, building, and improving.
+
+**Let's connect and build something interesting!**
 <!--
 **aman648/aman648** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
